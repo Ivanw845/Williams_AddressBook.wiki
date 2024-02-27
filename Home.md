@@ -36,7 +36,7 @@ Place screenshots of each find here.
 
 
 ## Section E: Commit History
-[ Screen shots showing the GitHub repository commit](http://borg.csueastbay.edu/~grewe/CS401/Projects/GIthubCommits.html)s,[ Show Code tree](http://borg.csueastbay.edu/~grewe/CS401/Projects/CodeTree.html)
+![image](https://github.com/Ivanw845/williams_AddressBook/assets/118638792/5b566517-0c28-463b-96a6-9b6070e41cb1)
 
 ## Section F: Demonstrate Project
 Create YouTUBE video and give link in this section - The video must have clearly visible screen and text AND must include audio. You need to actively run your code and step through the steps discussed in D.1- D.4 which will show the full use of the program.
